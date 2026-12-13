@@ -1,0 +1,192 @@
+# ==================================================================
+#  YOUTUBE SHORTS AUTOPILOT — settings. Ikkada matrame marchandi.
+# ==================================================================
+
+page:
+  handle: "@nextversion_telugu"
+  audience: "18-35 Telugu people (students, job holders) in AP & Telangana"
+  language_style: >
+    Spoken Telugu (mana roju maatlade Telugu) written in TELUGU SCRIPT. Simple English words allowed
+    in Telugu script (ఫోన్, స్కిల్, జాబ్). Like a friend talking. Short, clear, punchy. No bookish Telugu.
+
+# ---------------- YOUTUBE ----------------
+youtube:
+  my_handle: ""             # mee YouTube channel handle (@ lekunda). Example: "nextversion_telugu"  (brain stats chadavadaniki)
+  privacy: "public"
+  post_mode: "buffer"       # auto post through Buffer (no approval, no Telegram needed)
+  category_id: "22"         # 22 = People & Blogs, 27 = Education
+
+# Competitor YouTube channels (handles, @ lekunda). Brain studies their viral Shorts: title formula, hook, points, picture style.
+# Telegram lo kuda add cheyochu:  /ytadd handle1 handle2
+competitors:
+  # - "channel_handle_1"
+  # - "channel_handle_2"
+competitor_videos_each: 15
+competitor_every_days: 3
+viral_multiplier: 2.0
+
+# ---------------- CONTENT ----------------
+# Brain tests all niches and gives more posts to the winners.
+niches:
+  daily_life: "useful things every Indian/Telugu person should know: services, rules, rights, free facilities, daily-life tips (petrol bunk, bank, bus, railway, phone, home)"
+  business_ideas: "small business / side-income ideas a Telugu person can start: what it is, estimated cost, time, estimated profit, simple steps (farming, vehicles, shops, home-based)"
+  beliefs_traits: "popular beliefs, body signs, habits and traits that elders say mean luck / character / future (always written as 'people say / belief', positive and curious)"
+  health_habits: "everyday health habits, sleep, exercise challenges, food myths (general wellness only, NO medical treatment, NO cures)"
+  hidden_secrets: "'99% people don't know' surprising, TRUE, useful facts and myth-busting about daily life, money habits, body, food"
+  psychology: "human behaviour, life lessons, habits of smart / respected people, what to do at each age (ethical)"
+  relationships: "marriage, husband-wife harmony, family, in-laws, friendship, respect: tips and mistakes. Respectful and clean: NOTHING sexual or adult"
+
+# Every Short uses ONE of these formats (two in a row never the same). Each format only goes with the niches listed.
+formats:
+  must_know:
+    niches: [daily_life, health_habits]
+    points: [6, 8]
+    words: [2, 8]
+    how: "Title says EVERYONE must know this. Points = short numbered facts / free services / rules / rights, 2-8 words each. Very practical India daily life."
+  business_numbers:
+    niches: [business_ideas]
+    points: [6, 8]
+    words: [3, 10]
+    how: "ONE small business idea. Points = what it is, cost (Rs, estimated), time, estimated monthly profit (Rs), simple steps, last point = repeat/scale. Mark every money figure as estimate with the word అంచనా. Never promise earnings."
+  signs_beliefs:
+    niches: [beliefs_traits, psychology]
+    points: [5, 6]
+    words: [3, 10]
+    how: "Signs / traits / habits that people say mean luck or character. Say clearly it is a belief (పెద్దలు అంటారు / నమ్మకం ప్రకారం). Positive, curious, shareable: viewer checks themselves."
+  problems_if:
+    niches: [beliefs_traits, daily_life, psychology, health_habits, relationships]
+    points: [5, 6]
+    words: [3, 10]
+    how: "Title = problems that come if you do / do not do X (age, habit, mistake). Points = specific relatable consequences, simple and real."
+  self_challenge:
+    niches: [health_habits, psychology]
+    points: [6, 7]
+    words: [3, 9]
+    how: "Title = 'if you can't do these, don't think you are strong/smart'. Points = measurable mini-challenges (e.g. 40 pushups, 1 minute plank). Viewer tests himself and comments."
+  secrets_99:
+    niches: [hidden_secrets, health_habits, daily_life]
+    points: [6, 6]
+    words: [3, 10]
+    how: "Title = 99% people don't know these. Points = surprising, TRUE, useful, specific facts or myth-busting about daily habits (food, sleep, water, money habits)."
+  compare_numbers:
+    niches: [hidden_secrets, daily_life]
+    points: [7, 10]
+    words: [2, 8]
+    how: "Interesting NUMBER list in the form 'item - value': price of the same thing in different countries, distances, prices in 1947 vs today, size or colour-code meanings, which country each brand belongs to, salaries of posts. Only numbers you are sure of."
+  habit_list:
+    niches: [health_habits]
+    points: [8, 10]
+    words: [3, 9]
+    how: "General wellness list: best time to drink water, foods that help for a goal, healthy daily habits, signs to see a doctor. Say 'సాధారణ సమాచారం'. NO disease treatment, NO cures, NO medicine."
+  traits_list:
+    niches: [psychology, relationships]
+    points: [8, 10]
+    words: [3, 9]
+    how: "10 traits of smart / respected people, things to do at age 18-25-30, habits of successful people, mistakes to avoid. Each point specific and quotable."
+  couple_tips:
+    niches: [relationships]
+    points: [6, 8]
+    words: [3, 10]
+    how: "Respectful tips for a happy marriage / family: what a good husband or wife does, mistakes that break trust, how to talk. Clean, warm, practical. Nothing sexual."
+  do_dont:
+    niches: [daily_life, health_habits, psychology, relationships]
+    points: [5, 7]
+    words: [3, 10]
+    how: "Alternate DO and DON'T lines (clear 'చేయండి' / 'చేయకండి' markers). Specific, not generic."
+
+# PROVEN on this channel (your own most-viewed Shorts: 7.2M, 4M, 1.6M views). The writer ALWAYS follows these.
+seed_rules:
+  - "TITLE: a promise or curiosity about something close to the viewer's life (luck, 'everyone must know', a business with numbers, problems after a choice, a self-test, '99% don't know'). 6-12 words, bold."
+  - "TOPICS that won: body/luck signs (7.2M), things every petrol-bunk visitor must know (4M), farming/business ideas with rupee cost and profit (1.6M), problems of late marriage, 'if you can't do these you are not strong', car/auto business ideas, 'secrets 99% don't know', sleep and room habits."
+  - "POINTS: 5-8 SHORT numbered lines (2-9 words). Concrete things, numbers, names of real places and vehicles. No long sentences, no motivational talk."
+  - "PICTURE: one clear real-life photo that shows the topic at a glance (petrol pump worker, black pepper, car, wedding couple, exercise, empty chair). Photo on top, text below, nothing else."
+  - "ENDING: the picture ends with a follow line. Things the viewer can test or answer (comment) help."
+  - "Other Telugu channels at 5-13M views use the SAME look and these topic families: health habits and tips, husband-wife / marriage tips, omens and beliefs (birth dates, colour to wear each day, Puranas), interesting number lists (distances, prices in other countries, 1947 prices, size and colour meanings, salaries), traits of smart people / things to do at 18, business ideas with figures. Copy the TOPIC FAMILIES and TITLE STYLE, never their words."
+  - "TITLES that worked: a quoted statement with ... or !! , 'N signs / N mistakes / N things to do', 'మీకు తెలుసా?', 'తప్పకుండా', 'అత్యంత', 'ఖచ్చితంగా'. Curiosity gap: promise the answer inside the list."
+  - "DENSE value: 7-10 short numbered lines are fine when each line is a concrete fact, figure or step (viewers pause, replay, save and share). Last picture line: ask to share and follow."
+  - "NEVER copy: sexual or adult topics, disease cures, real people's names or photos, income promises."
+  - "Written like an elder brother telling something useful in simple spoken Telugu."
+winners:
+  - "[competitor 13M] \"చెడుకాలం ముగిసిపోతున్న శుభసూచనలు..!!\" (omens list)"
+  - "[competitor 11M] ఇండియా నుంచి విదేశాలకు ఎంత దూరమో తెలుసా? (country - km list)"
+  - "[competitor 11M] రోడ్డుల మధ్య చెట్లు ఎందుకు నాటతారు? (reason list)"
+  - "[competitor 6.6M] వేర్వేరు దేశాల్లో పార్లే-జీ బిస్కెట్ల ధర (country - price)"
+  - "[competitor 5.9M] 1947 లో ఇలా రేట్లు ఉండేవి (old prices)"
+  - "[competitor 5.8M] బట్టలపై XXL, XL, L, M అని సైజ్ ఉంటే దాని అర్థం ఏమిటంటే..! (size chart)"
+  - "[competitor 4.6M] బాటిల్ మీద ఉన్న రంగు మూతలు ఏమి చెబుతాయి? (colour meanings)"
+  - "[competitor 9.5M] \"18 ఏళ్ల వయసులో తప్పకుండా చేయాల్సిన పనులు\" / ప్రతి వ్యక్తి పాస్ కావాల్సిన 10 శారీరక ఫిట్నెస్ పరీక్షలు"
+  - "[competitor 7.8M] అనారోగ్యంగా ఉన్నప్పుడు ఇవి తినండి / ఆరోగ్యానికి ఉత్తమ సూచనలు (general health lists)"
+  - "[competitor 7M] భర్త / భార్య యొక్క 11 అలవాట్లు (marriage tips)"
+  - "బోటని వేలికి వెంట్రుకలు ఉన్న వారు చాలా అదృష్టవంతులు… (7.2M views)"
+  - "పెట్రోల్ బంక్ కి వెళ్లే ప్రతివారూ ఇది తప్పక తెలుసుకోవాలి! మీరు పొందే 7 ఉచిత సేవలు ఇవే (4M)"
+  - "మీ డబ్బు రెట్టింపు కావాలంటే నల్ల మిరియాల పంటను నాటండి (1.6M)"
+  - "30 ఏళ్ల తర్వాత పెళ్లి చేసుకుంటే కలిగే సమస్యలు! (263K)"
+  - "మీరు ఇవి చేయలేకపోతే మిమ్మల్ని మీరు strong అని అనుకోకండి (197K)"
+  - "ఒక Car తో నెలకి ₹17,000 లాభం... ఎలాంటి డ్రైవింగ్ లేకుండా! (169K)"
+  - "డబ్బు నుండి డబ్బు సంపాదించడం ఎలా! (auto and camera business ideas)"
+  - "99% ప్రజలకి తెలియని రహస్యాలు… (apple, almonds, lemon, water, sleep)"
+  - "నిద్రపోతున్నప్పుడు ఖాళీ కుర్చీ పెడుతున్నారా... (sleep room habits)"
+cta_line: "ఉపయోగపడిందా? Share చేయండి + Follow అవ్వండి"
+look_variants: [torn, torn_big, torn_dark, torn_yellow, classic]   # torn = white page | torn_dark = maroon page | torn_yellow = yellow page (all seen on 5-13M view channels) | classic = control
+accents: ["#D11A1A", "#1565C0", "#2E7D32", "#E65100"]   # title highlight colour rotates (white background stays)
+daily_cap: 2                # max Shorts per day (set 1 = only the morning Short is made)
+video_seconds: 6            # one still picture for 6 seconds (no zoom, no moving text)
+
+title_styles:
+  - "everyone must know (ప్రతి ఒక్కరూ తెలుసుకోవాలి)"
+  - "benefit + number (₹ / నెలకి / 7 ఉచిత)"
+  - "99% people don't know"
+  - "if you can't do these..."
+  - "problems after / if you..."
+  - "luck / sign curiosity (అదృష్టవంతులు)"
+  - "quoted shocking statement with ... or !! (curiosity gap)"
+  - "మీకు తెలుసా? comparison with numbers"
+  - "do these at age N / N signs / N mistakes"
+  - "hard truth"
+
+title_lengths: ["medium (6-8 words)", "long (9-12 words)"]
+
+banned_words: [digital marketing, freelancing, freelance, affiliate, course, guaranteed, guarantee, కోర్స్, గ్యారంటీ,
+               crypto, bitcoin, stock tips, betting, casino, loan app, cure, cures, treatment, diagnosis, miracle, sex, sexual, సెక్స్, bedroom, బెడ్రూమ్, condom, కండోమ్, porn, period,
+               stock, stocks, share market, sensex, nifty, mutual fund, స్టాక్, షేర్ మార్కెట్]
+
+# ---------------- LOOK ----------------
+theme:
+  background: "#FFFFFF"
+  text: "#111111"
+  highlight: "#D11A1A"      # 1-2 title words + point numbers
+  muted: "#8A8A8A"
+size: { width: 1080, height: 1920 }
+layout:
+  photo_area: 0.34          # top 34% = photos (whole picture shown, nothing cut)
+  bottom_safe: 0.13         # YouTube buttons/title area kept empty
+  right_safe: 120
+
+# ---------------- CREATE ----------------
+create:
+  drafts: 3
+  trend_chance: 0.3
+  max_hashtags: 5
+  ai_photo_pick: true
+  fact_check: true          # facts + news: Gemini checks every point with Google Search
+  market_radar: true        # study top viral Telugu Shorts of the week (needs YouTube connected)
+  search_demand: true       # what Telugu people search on YouTube right now (free autocomplete)
+  viewer_requests: true     # read your comments for topic requests (needs YouTube connected)
+
+# ---------------- BRAIN ----------------
+brain:
+  explore_floor: 0.1
+  min_tries: 3
+  score_after_hours: 48
+  recency_half_life_days: 30
+  topic_similarity_limit: 0.86
+  weights: { hook: 0.10, reach: 0.40, spread: 0.05, value: 0.25, follow: 0.20 }   # reach = views, value = likes, follow = subscribers
+
+safety:
+  reach_drop_reels: 6
+  reach_drop_ratio: 0.3
+  slow_mode_days: 5
+
+ai:
+  text_models: ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"]
+  embed_model: "gemini-embedding-001"
